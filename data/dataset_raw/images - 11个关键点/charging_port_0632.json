@@ -1,0 +1,227 @@
+{
+  "version": "3.2.6",
+  "flags": {},
+  "shapes": [
+    {
+      "kie_linking": [],
+      "label": "port",
+      "score": 0.9149210453033447,
+      "points": [
+        [
+          499.7987927565393,
+          117.29376257545267
+        ],
+        [
+          593.0583501006037,
+          117.29376257545267
+        ],
+        [
+          593.0583501006037,
+          207.5352112676056
+        ],
+        [
+          499.7987927565393,
+          207.5352112676056
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "DC-",
+      "score": 0.9929247498512268,
+      "points": [
+        [
+          525.6539235412475,
+          164.37625754527159
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "CC2",
+      "score": 0.9944254159927368,
+      "points": [
+        [
+          544.1649899396378,
+          137.31388329979876
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "DC+",
+      "score": 0.9934895038604736,
+      "points": [
+        [
+          565.6941649899396,
+          163.169014084507
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "PE",
+      "score": 0.9938969016075134,
+      "points": [
+        [
+          547.2837022132798,
+          185.90543259557342
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "S-",
+      "score": 0.9918614029884338,
+      "points": [
+        [
+          529.8792756539235,
+          143.75251509054323
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "S+",
+      "score": 0.9928278923034668,
+      "points": [
+        [
+          558.651911468813,
+          143.04828973843055
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "CC1",
+      "score": 0.9953849911689758,
+      "points": [
+        [
+          545.4728370221328,
+          157.0321931589537
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "A-",
+      "score": 0.990341305732727,
+      "points": [
+        [
+          529.979879275654,
+          191.0362173038229
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "A+",
+      "score": 0.9916912317276001,
+      "points": [
+        [
+          564.4869215291751,
+          189.82897384305832
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "Edg1",
+      "score": 0.9748390913009644,
+      "points": [
+        [
+          525.0,
+          122.0
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "Edg2",
+      "score": 0.9756308197975159,
+      "points": [
+        [
+          567.6056338028169,
+          122.22334004024141
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    }
+  ],
+  "imagePath": "charging_port_0632.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280,
+  "description": ""
+}

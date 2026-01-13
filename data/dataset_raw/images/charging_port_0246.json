@@ -1,0 +1,108 @@
+{
+  "version": "3.2.6",
+  "flags": {},
+  "shapes": [
+    {
+      "kie_linking": [],
+      "label": "port",
+      "score": 0.9041973352432251,
+      "points": [
+        [
+          357.816162109375,
+          388.88671875
+        ],
+        [
+          467.2662353515625,
+          388.88671875
+        ],
+        [
+          467.2662353515625,
+          495.390380859375
+        ],
+        [
+          357.816162109375,
+          495.390380859375
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "one",
+      "score": 0.9430592060089111,
+      "points": [
+        [
+          386.8,
+          439.1
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "two",
+      "score": 0.991256833076477,
+      "points": [
+        [
+          415.5,
+          412.7
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "three",
+      "score": 0.9875074028968811,
+      "points": [
+        [
+          433.9,
+          444.0
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "four",
+      "score": 0.9981977939605713,
+      "points": [
+        [
+          405.4,
+          469.4
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    }
+  ],
+  "imagePath": "charging_port_0246.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280,
+  "description": ""
+}

@@ -1,0 +1,108 @@
+{
+  "version": "3.2.6",
+  "flags": {},
+  "shapes": [
+    {
+      "kie_linking": [],
+      "label": "port",
+      "score": 0.8052493333816528,
+      "points": [
+        [
+          754.7352294921875,
+          303.2095947265625
+        ],
+        [
+          919.5606689453125,
+          303.2095947265625
+        ],
+        [
+          919.5606689453125,
+          464.2408447265625
+        ],
+        [
+          754.7352294921875,
+          464.2408447265625
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "one",
+      "score": 0.9876796007156372,
+      "points": [
+        [
+          795.9349593495934,
+          386.17886178861784
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "two",
+      "score": 0.9981437921524048,
+      "points": [
+        [
+          831.869918699187,
+          336.7479674796748
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "three",
+      "score": 0.9897269606590271,
+      "points": [
+        [
+          869.1056910569105,
+          382.92682926829264
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "four",
+      "score": 0.9988747835159302,
+      "points": [
+        [
+          834.6341463414634,
+          426.3414634146341
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    }
+  ],
+  "imagePath": "charging_port_0147.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280,
+  "description": ""
+}

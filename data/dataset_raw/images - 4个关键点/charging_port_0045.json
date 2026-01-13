@@ -1,0 +1,108 @@
+{
+  "version": "3.2.6",
+  "flags": {},
+  "shapes": [
+    {
+      "kie_linking": [],
+      "label": "port",
+      "score": 0.9020550847053528,
+      "points": [
+        [
+          543.7635498046875,
+          336.80169677734375
+        ],
+        [
+          609.3173828125,
+          336.80169677734375
+        ],
+        [
+          609.3173828125,
+          400.10687255859375
+        ],
+        [
+          543.7635498046875,
+          400.10687255859375
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "one",
+      "score": 0.8996438384056091,
+      "points": [
+        [
+          562.0,
+          367.9
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "two",
+      "score": 0.9791485071182251,
+      "points": [
+        [
+          578.0,
+          350.1
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "three",
+      "score": 0.9625583291053772,
+      "points": [
+        [
+          591.4,
+          369.29999999999995
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "kie_linking": [],
+      "label": "four",
+      "score": 0.9845907688140869,
+      "points": [
+        [
+          575.3,
+          385.4
+        ]
+      ],
+      "group_id": 0,
+      "description": null,
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {}
+    }
+  ],
+  "imagePath": "charging_port_0045.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280,
+  "description": ""
+}
